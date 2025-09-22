@@ -1,0 +1,26 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://arkada-kazino-igrovye-avtomaty.vercel.com/sitemap.xml
+
+# Разрешить индексацию всем поисковым роботам
+User-agent: Googlebot
+Allow: /
+
+User-agent: Yandex
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Разрешить доступ к изображениям
+User-agent: *
+Allow: /*.jpg$
+Allow: /*.jpeg$
+Allow: /*.png$
+Allow: /*.gif$
+Allow: /*.webp$
+
+# Разрешить доступ к CSS и JS файлам
+Allow: /*.css$
+Allow: /*.js$
